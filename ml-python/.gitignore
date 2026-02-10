@@ -1,0 +1,12 @@
+# Ignore dataset folder
+dataset/
+
+# Ignore trained models
+*.h5
+
+# Ignore python cache
+__pycache__/
+
+# Ignore virtual environment
+venv/
+ecg_env/
