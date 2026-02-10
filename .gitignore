@@ -1,0 +1,19 @@
+# Datasets
+dataset/
+ml-python/test_images/
+
+# ML artifacts
+*.h5
+__pycache__/
+
+# Python env
+venv/
+ecg_env/
+
+# Java
+*.class
+target/
+
+# IDE
+.idea/
+.vscode/
